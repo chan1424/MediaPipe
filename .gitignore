@@ -1,0 +1,8 @@
+# Python 가상 환경 폴더 무시
+.venv/
+
+
+# 모든 .mp4 파일 무시
+*.mp4
+
+requirements.txt
